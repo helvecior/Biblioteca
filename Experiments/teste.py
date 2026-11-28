@@ -44,30 +44,30 @@ def shape_selection_menu():
 def simple_format_answer(measure_simple, shape):
   
   # perguntar ao usuário o valor do raio ou do lado, dependendo da forma geométrica selecionada
-  values_colected = int(input(f"Qual o valor do {measure_simple} do {shape} que você deseja calcular a área? "))
+  value_collected = float(input(f"Qual o valor da {measure_simple} do {shape} que você deseja calcular a área? "))
   
   if shape == "círculo":
-    area = values_colected ** 2 * 3.14
+    area = value_collected ** 2 * 3.14
     print(f"A área do {shape} é: {area:.2f}")
 
-  if shape == "quadrado":
-    area = values_colected ** 2
+  elif shape == "quadrado":
+    area = value_collected ** 2
     print(f"A área do {shape} é: {area:.2f}")
 
 def complex_format_answer(measure_name_1, measure_name_2, shape):
   
-  print(f"Qual o valor do {first_value} e da {second_value} do {shape} que você deseja calcular a área? ")
-  
-  first_value = int(input(f"{measure_name_1}: "))
-  second_value = int(input(f"{measure_name_2}: "))
+  print(f"Qual o valor da {measure_name_1} e da {measure_name_2} do {shape} que você deseja calcular a área? ")
 
-  values_colected = [ first_value, second_value ]
+  first_value = float(input(f"Valor da {measure_name_1}: "))
+  second_value = float(input(f"Valor da {measure_name_2}: "))
 
-  if shape == "triangle":
-    print(f"O resultado da área do {shape} é: {(values_colected[0] * values_colected[1]) / 2 }.")
+  if shape == "triângulo":
+    area = (first_value * second_value) / 2
+    print(f"O resultado da área do {shape} é: {area:.2f}.")
 
-  if shape == "rectangle":
-    print(f"O resultado da área do {shape} é: {values_colected[0] * values_colected[1]}.")
+  elif shape == "retângulo":
+    area = first_value * second_value
+    print(f"O resultado da área do {shape} é: {area:.2f}.")
 
 #endregion
 
