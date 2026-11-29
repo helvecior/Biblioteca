@@ -1,7 +1,8 @@
 from tkinter import ttk
 
+window = ttk
 
-janela = tk.Tk()
+janela = ttk.Tk()
 janela.title("")
 janela.geometry("700x400")
 
