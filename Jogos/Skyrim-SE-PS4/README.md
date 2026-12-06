@@ -1,6 +1,9 @@
 # Skyrim Special Edition (PS4): port de mods para CUSA05486 1.30
 
-> **Aviso:** nada aqui foi testado no console ainda. Use por sua conta e faça backup do save antes.
+> **Status dos testes (06/12/2026, CUSA05486 1.30):**
+> - ✅ **60 FPS**: funcionando (confirmado pelo contador de FPS).
+> - ✅ **720p**: funcionando.
+> - ⏳ **Cheats**: ainda não testados. Use por sua conta e faça backup do save antes.
 
 ## O que é
 
@@ -31,7 +34,7 @@ da 01.00. Os detalhes estão no [RELATORIO.md](./RELATORIO.md).
 | [referencias/CUSA05486-comunidade/](./referencias/CUSA05486-comunidade/) | `.json`, `.shn`, `.mc4` | Cheats da comunidade para a 01.00, 01.09 e 01.17 |
 | | [RELATORIO.md](./RELATORIO.md) | Relatório técnico do port |
 
-### Cheats da 1.30
+### Cheats da 1.30 (ainda não testados)
 
 - Vida/Stamina/Magia infinitas
 - Itens/dinheiro não diminuem
