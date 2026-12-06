@@ -1,0 +1,100 @@
+{
+  "name": "Skyrim",
+  "id": "CUSA05486",
+  "version": "01.30",
+  "process": "eboot.bin",
+  "credits": [
+    "Mrpc85",
+    "Wander FW9.00",
+    "port 01.30: Claude"
+  ],
+  "mods": [
+    {
+      "name": "Infinite Health/Stamina/Magic",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "846205",
+          "on": "9090909090",
+          "off": "C5FA1104C1"
+        }
+      ]
+    },
+    {
+      "name": "Infinite Items/Money (items don't decrease)",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "13F192",
+          "on": "90909090",
+          "off": "41295F10"
+        }
+      ]
+    },
+    {
+      "name": "Duplicate Items/Money When Used",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "13F192",
+          "on": "41015F10",
+          "off": "41295F10"
+        }
+      ]
+    },
+    {
+      "name": "Max Coins (after taking a stack from corpses)",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "139D35",
+          "on": "B83F420F00909090",
+          "off": "418B4424100345B4"
+        }
+      ]
+    },
+    {
+      "name": "99 Crafting Items (after Spending)",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "2216800",
+          "on": "41C74710630000004C8BBDD8FEFFFFE98989F2FD",
+          "off": "0000000000000000000000000000000000000000"
+        },
+        {
+          "offset": "13F192",
+          "on": "E969760D02909090909090",
+          "off": "41295F104C8BBDD8FEFFFF"
+        }
+      ]
+    },
+    {
+      "name": "99 Perks Points (reach next level)",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "AEB4C3",
+          "on": "C680390A000063",
+          "off": "4488B8390A0000"
+        }
+      ]
+    },
+    {
+      "name": "Max Skills and stats (need perks and save/load game after activating)",
+      "type": "checkbox",
+      "memory": [
+        {
+          "offset": "2216840",
+          "on": "C7048E00401C46C5FA10048EE960465CFE",
+          "off": "0000000000000000000000000000000000"
+        },
+        {
+          "offset": "7DAEAC",
+          "on": "E98FB9A301",
+          "off": "C5FA10048E"
+        }
+      ]
+    }
+  ]
+}

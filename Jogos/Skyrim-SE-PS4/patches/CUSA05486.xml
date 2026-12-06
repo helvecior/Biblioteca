@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <TitleID>
+        <ID>CUSA05486</ID>
+    </TitleID>
+    <Metadata Title="Skyrim"
+              Name="60 FPS Unlock"
+              Author="illusion (port 01.30)"
+              Note="iVSyncPresentInterval:Display 2 -> 1"
+              PatchVer="1.0"
+              AppVer="01.30"
+              AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes32" Address="0x01433ec1" Value="0x00000001"/>
+            <Line Type="bytes32" Address="0x01433f20" Value="0x00000001"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Skyrim"
+              Name="Resolution Patch (720p for Base)"
+              Author="illusion (port 01.30)"
+              PatchVer="1.0"
+              AppVer="01.30"
+              AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes32" Address="0x016f4b80" Value="0x00000500"/>
+            <Line Type="bytes32" Address="0x016f4b84" Value="0x000002d0"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Skyrim"
+              Name="60 FPS Unlock"
+              Author="illusion"
+              PatchVer="1.0"
+              AppVer="01.17"
+              AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes32" Address="0x013a3a55" Value="0x00000001"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Skyrim"
+              Name="Resolution Patch (720p for Base)"
+              Author="illusion"
+              PatchVer="1.0"
+              AppVer="01.17"
+              AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes32" Address="0x016695ab" Value="0x00000500"/>
+            <Line Type="bytes32" Address="0x016695af" Value="0x000002d0"/>
+        </PatchList>
+    </Metadata>
+</Patch>

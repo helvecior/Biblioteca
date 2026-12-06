@@ -7,6 +7,7 @@ Repositório pessoal para reunir materiais de estudo, guias, experimentos e recu
 - [Arquivos gerados pelo ChatGPT](#arquivos-gerados-pelo-chatgpt)
 - [Experimentos](#experimentos)
 - [Extensões do Visual Studio Code](#Extensões-do-Visual-Studio-Code)
+- [Jogos](#jogos)
 - [Materiais de estudo](#materiais-de-estudo)
 
 ## Pastas do repositório
@@ -28,6 +29,12 @@ Pequenos projetos e testes de programação. Atualmente, a pasta contém uma cal
 Diretório com extensões e temas do VS Code, incluindo ferramentas para comentários, Markdown e realce de sintaxe.
 
 [Abrir a pasta **Extensions**](./Extensions/)
+
+### Jogos
+
+Mods, patches e cheats de jogos. Atualmente, a pasta contém o port de mods do Skyrim Special Edition para a versão europeia do PS4 (CUSA05486, 1.30).
+
+[Abrir a pasta **Jogos**](./Jogos/)
 
 ### Materiais de estudo
 
